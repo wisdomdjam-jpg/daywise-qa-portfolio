@@ -1,11 +1,11 @@
 # Daywise: Security, QA and Governance Case Study
 
-![Role](https://img.shields.io/badge/Role-QA%20%26%20Security%20Lead-1f6feb) ![Critical findings](https://img.shields.io/badge/Critical%20findings-8%2F8%20closed-2ea043) ![Status](https://img.shields.io/badge/App-Live%20in%20production-2ea043) ![Period](https://img.shields.io/badge/Period-Oct%E2%80%93Dec%202026-6e7781)
+![Role](https://img.shields.io/badge/Role-QA%20%26%20Security%20Lead-1f6feb) ![Critical findings](https://img.shields.io/badge/Critical%20findings-8%2F8%20closed-2ea043) ![Status](https://img.shields.io/badge/App-Live%20%26%20launch--ready-2ea043) ![Period](https://img.shields.io/badge/Period-Oct%E2%80%93Dec%202026-6e7781)
 
 **Wisdom Kwame Djam** · MPS Information Security, Northeastern University · Toronto
 [LinkedIn](https://www.linkedin.com/in/wisdom-djam-680711266) · [GitHub](https://github.com/wisdomdjam-jpg)
 
-> Took a startup's wellness app from prototype to a live, paying product in ten weeks: found and closed every critical security issue, built the test process, and put privacy, legal and change-control governance in place before launch.
+> Took a startup's wellness app from prototype to a live, launch-ready product in six weeks: found and closed every critical security issue, built the test process, and put privacy, legal and change-control governance in place before launch.
 
 ## Summary
 
@@ -17,17 +17,17 @@ I joined through an experiential learning project as the **QA, security and gove
 
 **What I did:** ranked every risk with the founder, fixed issues in order of impact under a written approval process, tested each fix on real devices and live systems, and wrote the test plan, launch checklist and governance controls the business now runs on.
 
-**The outcome:** 0 critical findings, live payments, a custom domain, an installable phone app, and a repeatable process the founder can use after I hand off.
+**The outcome:** 0 critical findings, live payments set up, a custom domain, an installable phone app, and a repeatable process the founder can use after I hand off.
 
 ## Results
 
 | | |
 |---|---|
 | **8 of 8** critical security findings closed | Deep scan on Nov 15 found 12 issues, 8 critical. Scan now reports **0 critical**. |
-| **9** fixes built, tested and shipped | Each one logged with finding, fix, test evidence, approval and anything left open. |
+| **11** changes built, tested and shipped | Each one logged with finding, fix, test evidence, approval and anything left open. |
 | **Tested, not assumed** | 33 isolated tests for the booking clash fix, 51 for paid-content protection, plus manual tests on real devices and in Stripe test mode. |
 | **130+ check** launch checklist | 18 sections, covering everything from install on iPhone and Android to live payments and background jobs. |
-| **Live launch** | Custom domain, PWA install, live Stripe and Google sign-in moved to production. |
+| **Live and launch-ready** | Custom domain, installable phone app, live Stripe and Google sign-in moved to production. |
 
 ## What I did
 
