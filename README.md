@@ -1,10 +1,23 @@
-# Daywise: QA, Security and Launch Readiness
+# Daywise: Security, QA and Governance Case Study
 
-**Wisdom Djam** · QA and Security Lead (experiential learning project) · Oct to Dec 2026
+![Role](https://img.shields.io/badge/Role-QA%20%26%20Security%20Lead-1f6feb) ![Critical findings](https://img.shields.io/badge/Critical%20findings-8%2F8%20closed-2ea043) ![Status](https://img.shields.io/badge/App-Live%20in%20production-2ea043) ![Period](https://img.shields.io/badge/Period-Oct%E2%80%93Dec%202026-6e7781)
 
-Daywise is a wellness web app for an early-stage startup in incubation. It offers daily guidance, a reading and meditation library, an AI "Ask" assistant, live 1:1 sessions booked against the founder's Google Calendar, and paid Premium plans through Stripe. It runs as an installable phone app (PWA) at [withdaywise.com](https://withdaywise.com).
+**Wisdom Kwame Djam** · MPS Information Security, Northeastern University · Toronto
+[LinkedIn](https://www.linkedin.com/in/wisdom-djam-680711266) · [GitHub](https://github.com/wisdomdjam-jpg)
 
-I joined to take the app from prototype to launch. I tested it end to end, found and fixed its security problems, and made it safe to take real payments. This repository documents that work. The app's source code belongs to the client and is not included.
+> Took a startup's wellness app from prototype to a live, paying product in ten weeks: found and closed every critical security issue, built the test process, and put privacy, legal and change-control governance in place before launch.
+
+## Summary
+
+[Daywise](https://withdaywise.com) is a wellness app from a Toronto startup in incubation. It combines daily guidance, a reading and meditation library, an AI assistant, 1:1 sessions booked against the founder's Google Calendar, and Premium plans through Stripe. It installs on phones as a progressive web app.
+
+I joined through an experiential learning project as the **QA, security and governance lead**, working directly with the founder. I owned testing, security remediation, launch readiness and the governance around every change. This repository documents that work. The application source code belongs to the client and is not included; the founder approved this case study.
+
+**The situation:** a working prototype about to take real payments, with a security scan showing 12 issues, 8 of them critical, including users being able to give themselves paid plans for free.
+
+**What I did:** ranked every risk with the founder, fixed issues in order of impact under a written approval process, tested each fix on real devices and live systems, and wrote the test plan, launch checklist and governance controls the business now runs on.
+
+**The outcome:** 0 critical findings, live payments, a custom domain, an installable phone app, and a repeatable process the founder can use after I hand off.
 
 ## Results
 
@@ -46,6 +59,7 @@ I joined to take the app from prototype to launch. I tested it end to end, found
 | **IAM** | Single admin, role checks on the server from the verified user, least privilege, secrets in a vault, access review at handoff |
 | **Data governance and privacy** | Retention schedule (10 and 30 days), deletion rights, user data isolation, Live and Test data separation |
 | **Risk and compliance** | Risk-ranked fix order, living risk register, policy-to-control alignment, legal review gate, audit-ready change log |
+| **Data and analytics** | Separated Live and Test metrics on the admin dashboard, flagged internal accounts so business numbers stay clean, verified scheduled data jobs by reconciling their output (slot counts, retention cleanup, plan expiries) |
 | **Responsible AI** | Crisis and medical-advice safety tests, prompt-injection risk logged, paid-content leakage blocked |
 
 ## Skills demonstrated
@@ -53,3 +67,8 @@ I joined to take the app from prototype to launch. I tested it end to end, found
 Security testing and remediation (authentication, authorisation, row-level access) · Payment testing (Stripe test and live modes, webhooks, refunds) · Manual and automated testing · Mobile and PWA testing (iOS Safari, Android Chrome) · Scheduled jobs and calendar integration · Risk prioritisation · Technical writing for non-technical stakeholders
 
 **Stack:** TypeScript, React, Lovable Cloud (Postgres with row-level security, server functions, scheduled jobs, encrypted secrets), Stripe, Google Calendar API, PWA
+
+## Contact
+
+Open to **Winter 2027 co-op** roles in QA, cybersecurity, IAM, data governance and risk and compliance.
+[LinkedIn](https://www.linkedin.com/in/wisdom-djam-680711266) · [GitHub](https://github.com/wisdomdjam-jpg)
