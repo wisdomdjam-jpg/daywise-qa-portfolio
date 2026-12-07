@@ -1,11 +1,13 @@
-# Timeline of work (Nov to Dec 2026)
+# Timeline of work (Oct to Dec 2026)
 
 | Date | Work | Result |
 |---|---|---|
+| Oct 28 to Nov 1 | First mobile test round on Android: 9 tests, 5 pass, 2 fail, 2 minor | Email sign-up and password recovery flagged as launch blockers |
 | Nov 3 | Encrypted database backup, mobile testing, Milestone 1 report | Delivered |
 | Nov 10 to 13 | Content review of all six Library areas | Suggestions adopted by the founder, including a safety line on a sensitive piece |
 | Nov 15 | Deep security scan: 12 findings, 8 critical. Fix order agreed | Approved |
 | Nov 17 | Milestone 2 report | Delivered |
+| Nov 18 | Formal mobile web test plan: 15 test cases, entry and exit criteria | Written |
 | Nov 19 | Calendar sync endpoint locked to the scheduler and admins | Built and tested |
 | Nov 19 | Nightly calendar job moved to managed scheduling, key kept in an encrypted vault | Built and tested |
 | Nov 20 | Users can no longer give themselves Premium, credits or fake bookings | Tested with Stripe test cards, published |
