@@ -1,8 +1,9 @@
 # Daywise: Security, QA and Governance Case Study
 
-![Role](https://img.shields.io/badge/Role-QA%20%26%20Security%20Lead-1f6feb) ![Critical findings](https://img.shields.io/badge/Critical%20findings-8%2F8%20closed-2ea043) ![Status](https://img.shields.io/badge/App-Live%20%26%20launch--ready-2ea043) ![Period](https://img.shields.io/badge/Period-Oct%E2%80%93Dec%202026-6e7781)
+![Role](https://img.shields.io/badge/Role-Security%20%26%20Data%20Privacy%20Review-1f6feb) ![Critical findings](https://img.shields.io/badge/Critical%20findings-8%2F8%20closed-2ea043) ![Status](https://img.shields.io/badge/App-Live%20%26%20launch--ready-2ea043) ![Period](https://img.shields.io/badge/Period-Oct%E2%80%93Dec%202026-6e7781)
 
-**Wisdom Kwame Djam** · MPS Information Security, Northeastern University · Toronto
+**Wisdom Kwame Djam** · MPS Informatics (Information Security Management), Northeastern University · Toronto
+**Security & Data Privacy Review**, Wisdomway Impact (Daywise) · Contract, part-time · Oct 2026 to present
 [LinkedIn](https://www.linkedin.com/in/wisdom-djam-680711266) · [GitHub](https://github.com/wisdomdjam-jpg)
 
 > Took a startup's wellness app from prototype to a live, launch-ready product in six weeks: found and closed every critical security issue, built the test process, and put privacy, legal and change-control governance in place before launch.
@@ -11,7 +12,7 @@
 
 [Daywise](https://withdaywise.com) is a wellness app from a Toronto startup in incubation. It combines daily guidance, a reading and meditation library, an AI assistant, 1:1 sessions booked against the founder's Google Calendar, and Premium plans through Stripe. It installs on phones as a progressive web app.
 
-I joined through an experiential learning project as the **QA, security and governance lead**, working directly with the founder. I owned testing, security remediation, launch readiness and the governance around every change. This repository documents that work. The application source code belongs to the client and is not included; the founder approved this case study.
+I work on contract with Wisdomway Impact, leading the **security and data privacy review** of Daywise and working directly with the founder. I owned testing, security remediation, launch readiness and the governance around every change. This repository documents that work. The application source code belongs to the client and is not included; the founder approved this case study.
 
 **The situation:** a working prototype about to take real payments, with a security scan showing 12 issues, 8 of them critical, including users being able to give themselves paid plans for free.
 

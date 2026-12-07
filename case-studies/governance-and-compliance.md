@@ -19,6 +19,21 @@ I treated Daywise's information as a managed asset across its whole lifecycle, n
 
 **The principle I worked to:** every promise in a policy must be backed by a control in the system, and every control must be tested. When the Privacy Policy promised chat cleanup that wasn't switched on yet, I logged it as a launch blocker rather than letting the policy and the system drift apart.
 
+
+## Mapped to the DAMA-DMBOK knowledge areas
+
+| DAMA knowledge area | What I did at Daywise |
+|---|---|
+| **Data governance** | Written approval for every change, a fix order agreed with the founder (the data owner), a dated decision log |
+| **Data security** | Closed 8 critical access-control gaps; least privilege; secrets in an encrypted vault |
+| **Data quality** | Reconciled scheduled-job output against expected results (slot counts, overlaps, retention cleanup, plan expiries); kept Live and Test data separate so reports stay accurate |
+| **Metadata management** | Classified information by sensitivity and audience; documented which records users may read but only the server may change |
+| **Document and content management** | Retention periods enforced by a scheduled job; content without clear rights unpublished, not deleted |
+| **Data storage and operations** | Encrypted database backup; version history and restore points before every release |
+| **Reference and master data** | Customer plan, credit and booking records protected as the single trusted source, changed only by verified events |
+
+**Roles in practice:** the founder acted as **data owner** (accountable, approved every decision), I acted as **data steward** (defined the rules, monitored quality and compliance, kept the records), and the platform acted as **custodian** (storage and technical controls).
+
 ## 1. Change governance: nothing ships without approval
 
 Daywise is built with an AI app builder, so every change is generated code. I put a control process around it:
