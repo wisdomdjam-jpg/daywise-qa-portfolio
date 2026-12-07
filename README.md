@@ -22,6 +22,7 @@ I joined to take the app from prototype to launch. I tested it end to end, found
 - **Bug fixing.** Fixed booking pages that never opened (nobody could book), a nightly calendar sync that broke after any cancellation, and a race where two people could book the same time.
 - **Feature work.** Business hours across two Google Calendars, a 30-minute slot grid with tests, server-side pricing, PWA install flow and custom domain cut-over.
 - **QA and test design.** Wrote the test strategy and a reusable launch checklist, ran manual tests on real devices and in Stripe test mode, and verified fixes against live nightly runs. [Test plan →](qa/mobile-test-plan.md) · [Test strategy →](qa/test-strategy.md) · [Launch checklist →](qa/launch-checklist.md)
+- **Governance, privacy and legal readiness.** Ran an approval process for every change, set data retention and deletion, aligned the Privacy Policy and Terms with what the app really does, tested the AI assistant's crisis and medical-advice safety rules, and protected content rights. [Read the case study →](case-studies/governance-and-compliance.md)
 - **Stakeholder management.** Agreed fix order with the founder, got approval before each change, sent same-day updates, and delivered two milestone reports.
 
 ## Repository contents
@@ -30,10 +31,22 @@ I joined to take the app from prototype to launch. I tested it end to end, found
 |---|---|
 | [case-studies/security-remediation.md](case-studies/security-remediation.md) | Seven fixes, each with finding, fix, test evidence and outcome |
 | [qa/test-strategy.md](qa/test-strategy.md) | How I tested: environments, accounts, devices, evidence |
+| [case-studies/governance-and-compliance.md](case-studies/governance-and-compliance.md) | Change control, access control, privacy and retention, legal pages, AI safety, risk management |
 | [qa/mobile-test-plan.md](qa/mobile-test-plan.md) | Formal test plan: scope, 15 test cases, entry and exit criteria, first-round results |
 | [qa/defect-report-template.md](qa/defect-report-template.md) | The defect report format I used |
 | [qa/launch-checklist.md](qa/launch-checklist.md) | The reusable pre-launch checklist I wrote |
 | [timeline.md](timeline.md) | Dated record of work delivered |
+
+## How this maps to the roles I'm pursuing
+
+| Area | Evidence in this project |
+|---|---|
+| **QA and testing** | Formal test plan with 15 cases and exit criteria, 130+ check launch checklist, defect lifecycle, regression, real-device iOS and Android testing, payment testing in test and live modes |
+| **Cybersecurity** | Closed 8/8 critical findings: unauthenticated endpoint, privilege escalation, broken access control, client-side pricing, unprotected paid content |
+| **IAM** | Single admin, role checks on the server from the verified user, least privilege, secrets in a vault, access review at handoff |
+| **Data governance and privacy** | Retention schedule (10 and 30 days), deletion rights, user data isolation, Live and Test data separation |
+| **Risk and compliance** | Risk-ranked fix order, living risk register, policy-to-control alignment, legal review gate, audit-ready change log |
+| **Responsible AI** | Crisis and medical-advice safety tests, prompt-injection risk logged, paid-content leakage blocked |
 
 ## Skills demonstrated
 
