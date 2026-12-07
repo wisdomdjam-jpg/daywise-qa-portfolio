@@ -1,6 +1,23 @@
-# Case study: governance, privacy and legal readiness
+# Case study: information governance, privacy and legal readiness
 
 Security fixes make an app safe from attackers. Governance makes it trustworthy to its users and defensible for the business. Alongside testing, I ran the governance work that took Daywise from a prototype to an app that could take real payments and hold personal data.
+
+
+## Information governance at a glance
+
+I treated Daywise's information as a managed asset across its whole lifecycle, not just as data in a database.
+
+| Lifecycle stage | Control I put in place or verified |
+|---|---|
+| **Create and capture** | New accounts start on the lowest privilege (Free); plan, credit and booking records can be created only by the server after a verified event |
+| **Classify** | Information sorted by sensitivity and audience: personal (journal, chats, bookings), commercial (payments, plans), licensed content (free vs paid), internal (admin, test accounts) |
+| **Store and secure** | Row-level access rules so users see only their own records; secrets in an encrypted vault; encrypted database backups |
+| **Use and share** | Paid content released only through short-lived links; AI answers for Free users limited to free content; Live and Test data kept separate for reporting |
+| **Retain** | Documented retention periods (AI chats: 10 days Free, 30 days Premium) enforced by a scheduled job, matching the Privacy Policy |
+| **Dispose** | User-initiated deletion (one chat, all chats, whole account) tested end to end; content that wasn't the owner's was **unpublished, not deleted**, to keep a record |
+| **Audit and account** | A dated change log for every fix (finding, fix, test, approval, still open), version history and restore points, an open-items register with owners and dates |
+
+**The principle I worked to:** every promise in a policy must be backed by a control in the system, and every control must be tested. When the Privacy Policy promised chat cleanup that wasn't switched on yet, I logged it as a launch blocker rather than letting the policy and the system drift apart.
 
 ## 1. Change governance: nothing ships without approval
 
@@ -38,7 +55,7 @@ A **restore point** (version history) is noted before every launch test, and enc
 - Usage sharing is an explicit, saved setting.
 - Analytics on the admin dashboard separate **Live** from **Test** numbers, and internal accounts are flagged so test activity never pollutes business data.
 
-**Maps to:** data governance, data minimisation, retention schedules, right to erasure, privacy by design (PIPEDA and GDPR principles).
+**Maps to:** information governance, records retention schedules, data minimisation, right to erasure, privacy by design. Applies the same principles that underpin Canadian privacy law (PIPEDA, and FIPPA for Ontario public bodies) and GDPR.
 
 ## 4. Legal pages and consumer protection
 
@@ -79,3 +96,13 @@ Daywise includes an AI assistant that answers in the founder's voice. I tested i
 - An ongoing weekly routine after launch: security scan, Stripe failed payments, and a check that new booking times keep appearing.
 
 **Maps to:** risk register, risk-based prioritisation, continuous monitoring.
+
+## 8. Records and documentation I produced
+
+Good governance depends on records that someone else can pick up and use. I wrote and maintained:
+
+- **Security fix log:** one entry per change, the same day, in a fixed five-part format.
+- **Mobile web test plan** and **launch checklist**, with a sign-off table per section.
+- **Open-items register** with owner, status and due date, reviewed at every check-in.
+- **Two milestone reports** and a **final handoff report**, so the business keeps its knowledge after I leave.
+- A **record of work done**, so future changes know what's already in place.
